@@ -36,7 +36,7 @@ em{font-style:italic;color:var(--a)}
 #pre.go .stripes{animation:sweep 1s cubic-bezier(.7,0,.3,1) forwards}
 @keyframes sweep{0%{opacity:0;transform:translateX(-30%)}20%{opacity:.9}100%{opacity:0;transform:translateX(30%)}}
 #pre img{width:min(300px,64vw);animation:pop .7s cubic-bezier(.2,1.4,.4,1) both}
-@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+@keyframes pop{from{opacity:0}to{opacity:1}}
 #pre.done{opacity:0;pointer-events:none}
 /* header */
 header{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;align-items:center;justify-content:space-between;padding:14px 4vw;background:#ffffffd9;backdrop-filter:blur(10px);border-bottom:2px solid var(--a)}
@@ -117,6 +117,9 @@ footer .logo img{height:56px;width:auto;margin:0 auto;}
 footer .soc{display:flex;gap:14px;justify-content:center;margin:18px 0}
 footer .soc a{width:44px;height:44px;border-radius:50%;background:#c1121f;display:grid;place-items:center}
 footer .soc svg{width:22px;height:22px;fill:#ffffff}
+footer .soc a.ig{width:auto;height:auto;padding:11px 18px;border-radius:999px;background:linear-gradient(45deg,#f09433,#dc2743 55%,#bc1888);color:#fff;font-weight:700;text-decoration:none;display:inline-flex;gap:8px;align-items:center}footer .soc a.ig svg{fill:none;width:20px;height:20px}
+.more{background:#101010}.mw{max-width:1100px;margin:auto}.mk{display:block;color:var(--a);font-weight:800;letter-spacing:3px;font-size:12px;text-transform:uppercase;margin-bottom:10px}.more h2.x{font-size:clamp(26px,5vw,48px);text-transform:uppercase;line-height:1.05}.more h2 em{font-style:normal;color:var(--a)}.ml{color:#bbb;margin:10px 0 24px}
+.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.mc{display:block;background:#1b1b1b;border:1px solid #333;border-radius:18px;padding:22px;color:#fff;text-decoration:none}.mc b{display:block;font-size:19px;margin-bottom:6px}.mc span{display:block;color:#bbb;font-size:15px;line-height:1.5}.mc i{display:inline-block;margin-top:14px;font-style:normal;font-weight:800;color:#fff;background:var(--a);border-radius:999px;padding:9px 18px}.mn{display:block;color:#888;margin-top:14px;font-size:13px}
 footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;font-size:12px;opacity:.85}
 .wa-fab{position:fixed;right:18px;bottom:18px;z-index:80;width:56px;height:56px;border-radius:50%;background:var(--a);display:grid;place-items:center;box-shadow:0 10px 26px #000a}
 .wa-fab svg{width:28px;height:28px;fill:var(--onacc)}
@@ -143,9 +146,9 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
 </style>
 </head>
 <body>
-<div id="pre"><div class="stripes"></div><img src="img/logo.webp" alt="AMB Veículos"></div>
+<div id="pre"><div class="stripes"></div><img src="img/logo.svg" alt="AMB Veículos"></div>
 <header>
- <a class="lg" href="#topo" aria-label="AMB Veículos"><img src="img/logo.webp" alt="AMB Veículos"></a>
+ <a class="lg" href="#topo" aria-label="AMB Veículos"><img src="img/logo.svg" alt="AMB Veículos"></a>
  <a class="btn" href="https://wa.me/5521988308175?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20ver%20o%20estoque%20da%20AMB%20Ve%C3%ADculos." target="_blank" rel="noopener">WhatsApp</a>
 </header>
 
@@ -153,7 +156,7 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
 <section class="hero">
  <div class="bgx" aria-hidden="true"></div>
  <div class="glow" aria-hidden="true"></div>
- <img class="lg2" src="img/logo.webp" alt="AMB Veículos">
+ <img class="lg2" src="img/logo.svg" alt="AMB Veículos">
  <h1>Mais do que vender, <em>realizamos sonhos</em></h1>
  <p class="sub">A AMB Veículos é a loja de seminovos de Campo Grande: carros revisados, a pronta entrega e com garantia. Planos com e sem entrada em até 60x.</p>
  <div class="veh" id="heroveh"><img src="img/ride-frame.webp" alt="Nissan Kicks Sense 2024 branco" width="1448" height="1086" fetchpriority="high"><span class="tag">imagem ilustrativa</span></div>
@@ -195,12 +198,10 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
 </div>
 <p class="reveal" style="margin-top:20px;font-size:.85rem;color:var(--mu)">Condições sujeitas à análise. Para financiamento, é necessário nome limpo, independentemente da entrada.</p>
 </div></section>
-<section class="extra" id="clientes" style="background:var(--bg)"><div class="in">
-<span class="kicker" style="color:var(--a);text-transform:uppercase;letter-spacing:2.5px;font-size:12px;font-weight:800">Clientes satisfeitos</span>
-<h2 class="sec reveal" style="text-align:left;margin:8px 0 0">Quem compra, recomenda</h2>
-<p class="reveal" style="color:var(--mu);margin-top:10px">Mais um cliente saindo de carro novo da AMB. A próxima entrega pode ser a sua.</p>
-<figure class="photo reveal"><img src="img/entrega.webp" alt="Cliente da AMB Veículos com o vendedor na loja" loading="lazy" width="700" height="875"><figcaption>Foto publicada pela loja · entrega em Campo Grande</figcaption></figure>
-</div></section>
+<section class="extra more" id="mais"><div class="in"><span class="kicker" style="color:var(--a);text-transform:uppercase;letter-spacing:2.5px;font-size:12px;font-weight:800">Mais opções</span><h2 class="sec reveal" style="text-align:left;margin:8px 0 0">Veículos revisados, com garantia</h2><p class="reveal" style="color:var(--mu);margin:10px 0 22px">A AMB divulga os veículos no Instagram e informa na bio pronta entrega e garantia.</p><div class="mg">
+<a class="mc" href="https://www.instagram.com/ambveiculos05/" target="_blank" rel="noopener"><b>Instagram da loja</b><span>@ambveiculos05, com vendas e entregas.</span><i>Abrir</i></a>
+<a class="mc" href="https://maps.app.goo.gl/iMjbGDdHp1iSZpgQ8" target="_blank" rel="noopener"><b>Como chegar</b><span>Localização da loja no Google Maps, link da bio do Instagram.</span><i>Ver no mapa</i></a>
+<a class="mc" href="https://wa.me/5521988308175" target="_blank" rel="noopener"><b>WhatsApp</b><span>Atendimento direto com a equipe.</span><i>Chamar</i></a></div></div></section>
 <section class="extra" id="local"><div class="in">
 <span class="kicker" style="color:var(--a);text-transform:uppercase;letter-spacing:2.5px;font-size:12px;font-weight:800">Onde estamos</span>
 <h2 class="sec reveal" style="text-align:left;margin:8px 0 0">Passe na loja</h2>
@@ -220,10 +221,10 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
 </main>
 
 <footer>
- <div class="logo"><img src="img/logo.webp" alt="AMB Veículos"></div>
+ <div class="logo"><img src="img/logo.svg" alt="AMB Veículos"></div>
  <div class="soc">
   <a href="https://wa.me/5521988308175?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20ver%20o%20estoque%20da%20AMB%20Ve%C3%ADculos." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-3.7-.9-3.1-1.3-5.1-4.6-5.3-4.8-.2-.2-1.3-1.7-1.3-3.2 0-1.5.8-2.3 1.1-2.6.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.2.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.3.1 1.7.8 2 .9.3.2.5.2.6.3.1.2.1.8-.1 1.5z"/></svg></a>
-  <a href="https://www.instagram.com/ambveiculos05/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.5 5.5a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg></a>
+  <a class="ig" href="https://www.instagram.com/ambveiculos05/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="#fff" stroke="none"/></svg>Instagram</a>
  </div>
  <small>AMB Veículos — Estrada do Magarça, 1.795, Campo Grande, Rio de Janeiro/RJ. Demo feita pela Próxima IA. Imagens de estúdio ilustrativas. Esta página é uma demonstração, não coleta dados e usa apenas cookies essenciais, conforme a LGPD.</small>
 </footer>
