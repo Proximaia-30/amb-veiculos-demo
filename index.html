@@ -204,8 +204,8 @@ Usamos apenas um cookie para lembrar sua escolha. Nada de rastreamento nesta dem
 </div>
 <script>
 addEventListener('load',()=>{document.body.classList.add('ready');
- if(!localStorage.getItem('ck'))document.getElementById('ck').classList.add('show');});
-const ck=v=>{localStorage.setItem('ck',v);document.getElementById('ck').classList.remove('show')};
+ try{if(!localStorage.getItem('amb_ck'))document.getElementById('ck').classList.add('show');}catch(e){document.getElementById('ck').classList.add('show');}});
+const ck=v=>{try{localStorage.setItem('amb_ck',v)}catch(e){};document.getElementById('ck').classList.remove('show')};
 document.getElementById('ckOk').onclick=()=>ck('1');
 document.getElementById('ckNo').onclick=()=>ck('0');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
